@@ -71,5 +71,8 @@ This is the technical documentation of the AtmoRep model. Please refer to each S
 * [Glossary](https://github.com/clessig/atmorep/wiki/Glossary)
 * [Analysis](https://github.com/clessig/atmorep/wiki/Analysis)
 
+# Performance:
+We have tested the code on different EuroHPC facilities. Please see [here](https://github.com/clessig/atmorep/wiki/Performance).  
+
 # AtmoRep developers meetings:
   * [Meeting Notes: 29-07-2024](https://github.com/clessig/atmorep/wiki/1st-AtmoRep-core-developers-Meeting)
