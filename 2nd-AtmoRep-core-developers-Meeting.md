@@ -5,7 +5,8 @@ Participants: Christian, Ilaria, Asma, Nishant, Ankit, Simon, Julius, Sindhu, Ma
 
 ### Meeting notes
 
-There is another project atmorep analysis. Some code amtorep reinterface. There, it enables to do analysis by converting the zarr to grib and get results and plots. Ilaria owns it and if somebody wants to be a collaborator, one can ask Ilaria to be a collaborator. 
+## Announcement
+There is another project name atmorep analysis. Some code amtorep reinterface. There, it enables to do analysis by converting the zarr to grib and get results and plots. Ilaria owns it and if somebody wants to be a collaborator, one can ask Ilaria to be a collaborator. 
 
 Ilaria and Christian cleaned the code and pushed to the develop. It will be merged to the main today. It contains small fixes which improve performance. 
 
@@ -13,6 +14,8 @@ H100 in Barcelona are better maybe due to their filesystem and hardware. Atmorep
 
 Bottleneck with dataloading code and team with BSC helped us. We are no longer dataloading bound.
 
+
+## Discussions
 Is there any documentation explaining the current to-do list? Issues are there in the repo. Currently, it is in the build-up phase. In principle, it will be in the issue that will be centrally located and easy to track and discuss. 
 
 What if we find new bugs? Just add a new issue with bug label or label feature request to propose new features
