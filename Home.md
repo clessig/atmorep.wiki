@@ -76,3 +76,4 @@ We have tested the code on different EuroHPC facilities. Please see [here](https
 
 # AtmoRep developers meetings:
   * [Meeting Notes: 29-07-2024](https://github.com/clessig/atmorep/wiki/1st-AtmoRep-core-developers-Meeting)
+  * [Meeting Notes: 12-08-2024](https://github.com/clessig/atmorep/wiki/2nd-AtmoRep-core-developers-Meeting)
