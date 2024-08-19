@@ -6,7 +6,7 @@ Participants: Christian, Ilaria, Asma, Nishant, Ankit, Simon, Julius, Sindhu, Ma
 ### Meeting notes
 
 ## Announcement
-There is another project name atmorep analysis. Some code amtorep reinterface. There, it enables to do analysis by converting the zarr to grib and get results and plots. Ilaria owns it and if somebody wants to be a collaborator, one can ask Ilaria to be a collaborator. 
+There is another project name atmorep analysis. Some code atmorep reinterface. There, it enables to do analysis by converting the zarr to grib and get results and plots. Ilaria owns it and if somebody wants to be a collaborator, one can ask Ilaria to be a collaborator. 
 
 Ilaria and Christian cleaned the code and pushed to the develop. It will be merged to the main today. It contains small fixes which improve performance. 
 
