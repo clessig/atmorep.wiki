@@ -22,9 +22,8 @@
 
 #### Convention for name branching: 
 * Name your branches using the following convention:
-* `<username>/<short description>/orig` → The original branch w.r.t. you devel your fix or feature
-* `<username>/<short description>/head` → The branch where you develop your feature
-     * Example: `iluise/fix-dims/{orig,head}`
+* `<username>/<origin-branch>/<short description>`
+     * Example: `iluise/develop/issue_15_fix_dims/`
 
 #### Opening Issues:
 * There should always be an open issue for what you are working on currently 
