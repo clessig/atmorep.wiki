@@ -1,4 +1,4 @@
-# Minutes from the 4th core developers meeting, 2024-09-09
+# 2024-09-09: Minutes from the 4th core developers meeting
 
 ### Participants: 
 Christian, Nishant, Ankit, Michael T., Julius, Ilaria, Michael L.
