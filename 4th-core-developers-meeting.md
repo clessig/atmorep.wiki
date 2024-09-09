@@ -3,7 +3,7 @@
 ### Participants: 
 Christian, Nishant, Ankit, Michael T., Julius, Ilaria, Michael L.
 
-###Notes
+### Notes
 - update by Nishant: 
     - first tests with running the code
     - started with the evaluation script (using publicy available voricity singleformer)
