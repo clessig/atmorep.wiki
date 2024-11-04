@@ -83,4 +83,5 @@ We have tested the code on different EuroHPC facilities. Please see [here](https
 
 # AtmoRep roadmap meetings:
   * [Meeting notes: 02-09-2024](https://github.com/clessig/atmorep/wiki/1st-AtmoRep-roadmap-meeting)
-  * [Meeting notes: 4-11-2024] https://github.com/clessig/atmorep/wiki/3rd-AtmoRep-roadmap-meeting
+  * [Meeting notes: 07-10-2024](https://github.com/clessig/atmorep/wiki/2nd-AtmoRep-roadmap-meeting)
+  * [Meeting notes: 4-11-2024](https://github.com/clessig/atmorep/wiki/3rd-AtmoRep-roadmap-meeting)
