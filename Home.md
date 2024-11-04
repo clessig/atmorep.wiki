@@ -55,6 +55,8 @@ Or (temporary) within the evaluation step by enabling the flag: `with_pytest = T
 #### Github projects
 * We will use github projects to structure developments and issues. 
 
+#### Weights and Biases: 
+we use `Wandb` in offline mode. please refer to this issue for the discussion: https://github.com/clessig/atmorep/issues/43
 
 #### Longer term plans:
 * pylint and flake8 to enforce consistent style
