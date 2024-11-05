@@ -1,5 +1,7 @@
+Date: 04.11.2024
+
 ### Javad intro:
-- working in Stefan Kesselheimers Group, trying to profile/improve code
+- working in Stefan Kesselheims Group, trying to profile/improve code
 - epicure project with BSC => gpu profiling looking at dataloader
     - where is the gpu memory leaking
     - convert venv to Apptainer image (more stable) => follow Apptainer container discussion up with Christian (Atos, Leonardo, JSC, BSC)
