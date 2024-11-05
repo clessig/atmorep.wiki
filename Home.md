@@ -81,7 +81,7 @@ We have tested the code on different EuroHPC facilities. Please see [here](https
   * [Meeting Notes: 26-08-2024](https://github.com/clessig/atmorep/wiki/3rd-AtmoRep-core-developers-meeting)
   * [Meeting Notes: 09-09-2024](https://github.com/clessig/atmorep/wiki/4th-AtmoRep-core-developers-meeting)
   * [Meeting Notes: 23-09-2024](https://github.com/clessig/atmorep/wiki/5th-AtmoRep-core-developers-meeting)
-  * [Meeting Notes: 04-10-2024](https://github.com/clessig/atmorep/wiki/6th-AtmoRep-core-developers-meeting)
+  * [Meeting Notes: 04-11-2024](https://github.com/clessig/atmorep/wiki/6th-AtmoRep-core-developers-meeting)
 
 # AtmoRep roadmap meetings:
   * [Meeting notes: 02-09-2024](https://github.com/clessig/atmorep/wiki/1st-AtmoRep-roadmap-meeting)
